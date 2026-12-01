@@ -120,3 +120,22 @@ button:where(:not(.gear,.mascot,.project-card,.asset-card,.design-sheet)),
   text-align:center;
   line-height:1.2;
 }
+
+/* 大屏沿用 1440px 的构图比例，避免固定像素上限让头像和控件显小。 */
+@media(min-width:1441px){
+  .profile-portrait{max-width:clamp(420px,29.1667vw,756px)}
+  header,.video-page .page-header{left:clamp(12px,.8333vw,21.6px);right:clamp(12px,.8333vw,21.6px);top:clamp(12px,.8333vw,21.6px)}
+  header nav,.page-header nav{gap:clamp(4px,.2778vw,7.2px)}
+  header nav button,header nav a,.page-header nav a,.page-header nav .contact-nav{
+    min-width:clamp(70px,4.8611vw,126px)!important;
+    height:clamp(28px,1.9444vw,50.4px)!important;
+    font-size:clamp(13px,.9028vw,23.4px)!important;
+    padding:0 clamp(11px,.7639vw,19.8px)!important;
+  }
+  .resume-timeline time,.section-kicker,.section-title>span,.result-count{font-size:clamp(13px,.9028vw,23.4px)}
+  .resume-timeline h2{font-size:clamp(20.16px,1.4vw,36.288px)}
+  .resume-timeline article>span,.profile-actions a,.profile-actions button{font-size:clamp(14px,.9722vw,25.2px)}
+  .profile-portrait figcaption{font-size:clamp(12px,.8333vw,21.6px)}
+  .profile-actions{gap:clamp(12px,.8333vw,21.6px)}
+  .profile-actions a,.profile-actions button{padding:clamp(12px,.8333vw,21.6px) clamp(18px,1.25vw,32.4px)}
+}
