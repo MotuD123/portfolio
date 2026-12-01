@@ -74,6 +74,21 @@ header nav,.page-header nav{width:88px;gap:3px}header nav button,header nav a,.p
 #portfolio .category-page-card,#portfolio .application-card{border-radius:var(--overview-radius);overflow:hidden}
 #portfolio .category-cover{border-radius:var(--overview-radius);overflow:hidden}
 
+/* 视频分类子页沿用一级页面的圆角，裁切封面及悬停背景。 */
+.video-page .category-page-card,.video-page .project-card,
+.video-page .category-cover,.video-page .project-art,
+.video-page .inline-project .detail-player{
+  border-radius:var(--overview-radius);
+  overflow:hidden;
+}
+
+/* 封面与文字组成一个连续外框，内侧接缝不重复做圆角。 */
+#portfolio .category-cover,.video-page .category-cover,
+.video-page .project-art{
+  border-radius:var(--overview-radius) var(--overview-radius) 0 0;
+  border-bottom:0;
+}
+
 /* 小型导航与返回按钮使用与卡片协调的圆角。 */
 :root{--navigation-radius:8px}
 header nav button,header nav a,.page-header nav button,.page-header nav a,
@@ -89,4 +104,10 @@ header nav button,header nav a,.page-header nav button,.page-header nav a,
   align-items:center;
   justify-content:center;
   text-align:center;
+}
+
+/* 统一操作按钮；作品卡片和开场角色保留各自的外框造型。 */
+button:where(:not(.gear,.mascot,.project-card,.asset-card,.design-sheet)),
+.resume-download,.outline-button,.page-back{
+  border-radius:var(--navigation-radius);
 }
