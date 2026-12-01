@@ -81,3 +81,12 @@ header nav button,header nav a,.page-header nav button,.page-header nav a,
 .profile-actions a,.profile-actions button,.application-website{
   border-radius:var(--navigation-radius);
 }
+
+/* 导航和收集状态按钮的文字在两个方向居中。 */
+header nav button,header nav a,.page-header nav button,.page-header nav a,
+.page-header nav .contact-nav,.stash{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+}
