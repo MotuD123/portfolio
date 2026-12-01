@@ -111,3 +111,12 @@ button:where(:not(.gear,.mascot,.project-card,.asset-card,.design-sheet)),
 .resume-download,.outline-button,.page-back{
   border-radius:var(--navigation-radius);
 }
+
+/* 所有作品详情共用的切换按钮文字居中。 */
+.project-pagination button{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  line-height:1.2;
+}
