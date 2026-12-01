@@ -67,3 +67,17 @@ header nav,.page-header nav{width:88px;gap:3px}header nav button,header nav a,.p
 .outline-button{transition:background .2s,color .2s}
 .outline-button:hover{background:#000;color:#fff}
 .detail-meta .pan-code{margin-left:10px}
+
+/* 一级展示区域统一圆角，保留原有尺寸与交互。 */
+:root{--overview-radius:18px}
+#crew,.profile-portrait img{border-radius:var(--overview-radius)}
+#portfolio .category-page-card,#portfolio .application-card{border-radius:var(--overview-radius);overflow:hidden}
+#portfolio .category-cover{border-radius:var(--overview-radius);overflow:hidden}
+
+/* 小型导航与返回按钮使用与卡片协调的圆角。 */
+:root{--navigation-radius:8px}
+header nav button,header nav a,.page-header nav button,.page-header nav a,
+.page-header nav .contact-nav,.stash,#again,#backTop,
+.profile-actions a,.profile-actions button,.application-website{
+  border-radius:var(--navigation-radius);
+}
