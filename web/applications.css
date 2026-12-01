@@ -1,0 +1,76 @@
+/* Share the existing portfolio grid, cover ratio and caption language. */
+.applications-board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.application-card{min-width:0;border-bottom:1px solid #000;color:#000;background:transparent;container-type:inline-size}
+.merit-cover{position:relative;isolation:isolate;overflow:hidden;aspect-ratio:16/9;background:#17110e;color:#eddbb5;padding:5.5cqw;letter-spacing:0}
+.merit-cover-art{position:absolute;z-index:-3;right:0;top:0;width:80%;height:100%;object-fit:cover;object-position:55% 52%;transition:transform .6s}
+.merit-cover-shade{position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,#17110e 0%,#17110ef2 23%,#17110e66 52%,transparent 76%),linear-gradient(0deg,#17110e99,transparent 30%)}
+.merit-cover:after{content:"";position:absolute;inset:1.5cqw;border:1px solid #d8b77b36;z-index:-1;pointer-events:none}
+.merit-cover-brand{display:flex;align-items:center;gap:1cqw;font:1.4cqw/1.4 Arial,sans-serif;letter-spacing:.25em;color:#c4ab7e}
+.merit-cover-brand svg{width:3cqw;height:3cqw;fill:none;stroke:currentColor;stroke-width:1.2}
+.merit-cover-copy{position:absolute;left:5.5cqw;top:30%;width:50%}
+.merit-cover-kicker{font-size:1.65cqw;letter-spacing:.14em;margin:0 0 1.6cqw;color:#b39c78}
+.merit-cover-copy h3{font-family:"Songti SC","STSong","SimSun",serif;font-size:7.3cqw;font-weight:400;line-height:1.3;letter-spacing:.05em;margin:0;color:#f0d9a5;white-space:nowrap}
+.merit-cover-english{font:1.3cqw/1.5 Arial,sans-serif;letter-spacing:.36em;margin:.8cqw 0 0;color:#cfb98f}
+.merit-cover-rule{height:1px;width:3cqw;background:#b6975f;margin:2.2cqw 0}
+.merit-cover-slogan{font-family:"Songti SC","STSong","SimSun",serif;font-size:2.5cqw;line-height:1.65;letter-spacing:.08em;color:#d0bda0;margin:0}
+.merit-cover-edition{position:absolute;left:5.5cqw;right:5.5cqw;bottom:3cqw;display:flex;justify-content:space-between;gap:1cqw;font:1cqw/1.5 Arial,sans-serif;letter-spacing:.12em;color:#b9a27e}
+.application-card-info{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 18px;letter-spacing:0;min-height:72px;transition:background .25s,color .25s}
+.application-card-info>div{min-width:0}
+.application-type,.application-tags{display:none}
+.application-card-info h4{margin:0;font-size:22px;font-weight:400;line-height:1.2;letter-spacing:-.045em}
+.application-card-info h4 span{font-size:12px;letter-spacing:0;margin-left:5px}
+.application-description{font-size:12px;line-height:1.4;margin:4px 0 0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.application-website{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 10px;border:1px solid currentColor;color:inherit;background:transparent;text-decoration:none;font-size:12px;letter-spacing:0;white-space:nowrap}
+.application-website svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.3}
+.application-card:hover .application-card-info{background:#000;color:#fff}
+.application-website:focus-visible{outline:2px solid #000;outline-offset:4px}
+/* Keep readable identity type at wide viewport sizes, like the original artwork. */
+#hero header .hero-identity{top:max(52px,3.8vw)}
+#hero .hero-identity strong{font-size:max(22px,1.8vw)}
+#hero .hero-identity span{font-size:max(12px,.85vw);margin-top:.5em}
+#hero{height:100svh;min-height:540px}
+#hero .hero-intro{bottom:3.5svh;width:80%;max-width:none;gap:8px}
+#hero .hero-intro .description{width:auto;font-size:clamp(13px,1.15vw,28px);line-height:1.6;letter-spacing:0}
+#hero .hero-intro #hint{font-size:clamp(11px,.85vw,20px)}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.application-card:hover .merit-cover-art{transform:scale(1.025)}}
+@media(max-width:800px){.applications-board{grid-template-columns:1fr}}
+@media(max-width:600px){
+ #hero{min-height:580px}
+ #hero header .hero-identity{top:75px}
+ #hero .hero-identity strong{font-size:22px}
+ #hero .hero-identity span{font-size:11px}
+ #hero .hero-intro{bottom:14svh;width:90%;gap:8px}
+ #hero .hero-intro .description{font-size:12px}
+ #hero .hero-intro #hint{font-size:11px}
+ header nav button,header nav a,.page-header nav a,.page-header nav .contact-nav{padding:0 7px!important}
+ #hero header .stash{top:34px}
+ .application-card-info{padding:11px 12px}
+ .application-card-info h4{font-size:20px}
+ .application-card-info h4 span{display:none}
+ .application-website{font-size:11px;gap:5px;padding:0 8px}
+}
+@media(prefers-reduced-motion:reduce){.merit-cover-art,.application-card-info{transition:none}}
+
+/* Match the resting WebGL plane while the photo initializes. */
+#bag{top:46%;width:min(32.3vw,45.7svh);height:auto;aspect-ratio:465/580}
+@media(max-width:600px){#bag{width:min(58vw,45.7svh)}}
+
+/* Keep the approved composition; scale down for narrower or shorter screens. */
+#hero .hero-identity strong{font-size:clamp(22px,1.8vw,46px)}
+#hero .hero-identity span{font-size:clamp(12px,.85vw,22px)}
+#hero header .hero-identity{top:clamp(52px,3.8vw,97px)}
+.gear.packed{animation:none!important;pointer-events:none;transform-origin:50% 50%}
+@media(max-width:600px){#hero header .hero-identity{top:75px}#hero .hero-identity span{font-size:11px}}
+
+#manifesto,body.scroll-fallback #manifesto{font-size:clamp(22px,3.27vw,47px);line-height:1.45;letter-spacing:0;max-width:1120px;left:50%;margin-left:max(-40vw,-560px)}
+
+#hero{min-height:100svh}#bag{width:min(58vw,744px,45.7svh)}
+@media(max-height:600px){#bag{width:min(58vw,744px,35.28svh)}#hero .hero-intro{bottom:3svh;gap:5px}#hero .hero-intro .description{font-size:12px;line-height:1.4}#hero .hero-intro #hint{font-size:10px}#hero .hero-identity strong{font-size:22px}#hero .hero-identity span{font-size:11px}#hero header .hero-identity{top:52px}}
+
+/* Stage items must not become browser scroll anchors as they disappear. */
+#hero,#hero *{overflow-anchor:none}
+
+/* Raise the identity block without changing its typography. */
+#hero header .hero-identity{top:calc(clamp(52px,3.8vw,97px) - 18px)}
+@media(max-width:600px){#hero header .hero-identity{top:69px}}
+@media(max-height:600px){#hero header .hero-identity{top:46px}}
